@@ -382,20 +382,27 @@ input::placeholder {
 
   /* ****************************card */
 
-#contactInfo {
-  display: flex;
-  flex-wrap: wrap;      
-  gap: 20px;             
-  justify-content: flex-start; 
+ #contactInfo {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    
+     align-items: flex-start !important;
+       justify-content: flex-start !important;  
+
+  }
+
+  .contact-card {
+    flex: 0 0 calc(50% - 20px);
+    max-width: 450px;
+    width: 100%;
+  } 
+
+
+
+
 }
 
-.contact-card {
-  flex: 0 0 calc(50% - 10px); 
-  box-sizing: border-box;      
-}   
-
-
-}
 
 /* الكارد */
 .action-btn.edit:hover{

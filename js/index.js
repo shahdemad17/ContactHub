@@ -107,15 +107,16 @@ function displayContact() {
   //دا عملتها عشان و مفيش كارد
   if (ContactList.length === 0) {
     contactinfoInput.innerHTML = `
-         <div class="full d-flex justify-content-center align-items-center mb-1 mt-4 py-4">
-          <div class="icon-full d-flex justify-content-center align-items-center rounded-4">
-            <i class="fa-solid fa-address-book"></i>
-          </div>
-        </div>
-        <div class="justify-content-center align-items-center text-center">
-          <h2>No contacts found</h2>
-          <p>Click "Add Contact" to get started</p>
-        </div>
+     <div class="w-100 d-flex flex-column justify-content-center align-items-center text-center d-lg-flex flex-lg-column  ">
+    <div class="full d-flex justify-content-center align-items-center mb-1 mt-4 py-4">
+      <div class="icon-full d-flex justify-content-center align-items-center rounded-4">
+        <i class="fa-solid fa-address-book"></i>
+      </div>
+    </div>
+
+    <h2>No contacts found</h2>
+    <p>Click "Add Contact" to get started</p>
+  </div>
     `;
     return;
   }
@@ -510,15 +511,16 @@ function searchContact() {
   // لو مفيش نتائج
   if (cartona === "") {
     cartona = `
-     <div class="full d-flex justify-content-center align-items-center mb-1 mt-4 py-4">
-          <div class="icon-full d-flex justify-content-center align-items-center rounded-4">
-            <i class="fa-solid fa-address-book"></i>
-          </div>
-        </div>
-        <div class="justify-content-center align-items-center text-center">
-          <h2>No contacts found</h2>
-          <p>Click "Add Contact" to get started</p>
-        </div>`;
+     <div class="w-100 d-flex flex-column justify-content-center align-items-center text-center d-lg-flex flex-lg-column  ">
+    <div class="full d-flex justify-content-center align-items-center mb-1 mt-4 py-4">
+      <div class="icon-full d-flex justify-content-center align-items-center rounded-4">
+        <i class="fa-solid fa-address-book"></i>
+      </div>
+    </div>
+
+    <h2>No contacts found</h2>
+    <p>Click "Add Contact" to get started</p>
+  </div>`;
   }
 
   contactinfoInput.innerHTML = cartona; // عرض النتائج
